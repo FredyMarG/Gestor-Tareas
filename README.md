@@ -34,8 +34,8 @@ Este proyecto cuenta con arquitectura de persistencia dual:
 
 ```bash
 # 1. Clonar el repositorio
-git clone https://github.com/FredyMarG/03-Gestor-Tareas-NodeJS-Nativo.git
-cd 03-Gestor-Tareas-NodeJS-Nativo
+git clone https://github.com/FredyMarG/Gestor-Tareas.git
+cd Gestor-Tareas
 
 # 2. Iniciar la aplicación y la Base de Datos
 npm start
